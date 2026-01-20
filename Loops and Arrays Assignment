@@ -1,0 +1,75 @@
+1. Write a program to create String array and print all the values in that array. 
+
+    #include <stdio.h>
+
+int main() {
+    // Create a string array
+    char names[5][20] = {
+        "Kanchana",
+        "Arun",
+        "Priya",
+        "Ravi",
+        "Meena"
+    };
+
+    // Print all values in the array
+    printf("String array values are:\n");
+    for (int i = 0; i < 5; i++) {
+        printf("%s\n", names[i]);
+    }
+
+    return 0;
+}
+OUTPUT:
+
+String array values are:
+Kanchana
+Arun
+Priya
+Ravi
+Meena
+
+
+2. Write a sample program for while loop and do-while loop.
+
+ While Loop Program (C):
+#include <stdio.h>
+
+int main() {
+    int i = 1;
+
+    while (i <= 5) {
+        printf("%d\n", i);
+        i++;
+    }
+
+    return 0;
+}
+Output:
+1
+2
+3
+4
+5
+
+2. Do-While Loop Program (C):
+
+#include <stdio.h>
+
+int main() {
+    int i = 1;
+
+    do {
+        printf("%d\n", i);
+        i++;
+    } while (i <= 5);
+
+    return 0;
+}
+Output:
+
+1
+2
+3
+4
+5
